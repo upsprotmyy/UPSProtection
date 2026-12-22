@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html class="scroll-smooth" lang="en">
 <head>
     <meta charset="utf-8"/>
@@ -18,7 +18,9 @@
     <meta name="twitter:description" content="Professional maintenance and repair services for electrical systems and equipment across Malaysia"/>
     <meta name="twitter:image" content="https://www.upsprotection.com.my/logo1.png"/>
     <meta name="description" content="Professional maintenance and repair services for electrical systems and equipment across Malaysia"/>
-    <link rel="icon" type="image/x-icon" href="UPS Logo.ico">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="favicon.ico">
     <link href="https://fonts.googleapis.com" rel="preconnect"/>
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet"/>
@@ -92,26 +94,26 @@
                 contact: "Hubungi"
             },
             zh: {
-                home: "首页",
-                projectPortfolio: "项目组合",
-                substationTesting: "变电站测试和调试",
-                maintenanceProject: "维护项目",
-                transformerTesting: "电力变压器测试和调试",
-                testEquipment: "测试设备",
-                aboutUs: "关于我们",
-                contactUs: "联系我们",
-                projectsCompleted: "项目完成",
-                maintenance: "维护",
-                projects: "项目",
-                professionalMaintenance: "为马来西亚各地的电气系统和设备提供专业维护和维修服务",
-                no: "编号",
-                maintenanceProjectHeader: "维护项目",
-                completionDate: "完成日期",
-                info: "信息",
-                maintenanceProjectsCompleted: "个维护项目于2001年至2009年完成",
-                equipment: "设备",
-                about: "关于",
-                contact: "联系"
+                home: "é¦–é¡µ",
+                projectPortfolio: "é¡¹ç›®ç»„åˆ",
+                substationTesting: "å˜ç”µç«™æµ‹è¯•å’Œè°ƒè¯•",
+                maintenanceProject: "ç»´æŠ¤é¡¹ç›®",
+                transformerTesting: "ç”µåŠ›å˜åŽ‹å™¨æµ‹è¯•å’Œè°ƒè¯•",
+                testEquipment: "æµ‹è¯•è®¾å¤‡",
+                aboutUs: "å…³äºŽæˆ‘ä»¬",
+                contactUs: "è”ç³»æˆ‘ä»¬",
+                projectsCompleted: "é¡¹ç›®å®Œæˆ",
+                maintenance: "ç»´æŠ¤",
+                projects: "é¡¹ç›®",
+                professionalMaintenance: "ä¸ºé©¬æ¥è¥¿äºšå„åœ°çš„ç”µæ°”ç³»ç»Ÿå’Œè®¾å¤‡æä¾›ä¸“ä¸šç»´æŠ¤å’Œç»´ä¿®æœåŠ¡",
+                no: "ç¼–å·",
+                maintenanceProjectHeader: "ç»´æŠ¤é¡¹ç›®",
+                completionDate: "å®Œæˆæ—¥æœŸ",
+                info: "ä¿¡æ¯",
+                maintenanceProjectsCompleted: "ä¸ªç»´æŠ¤é¡¹ç›®äºŽ2001å¹´è‡³2009å¹´å®Œæˆ",
+                equipment: "è®¾å¤‡",
+                about: "å…³äºŽ",
+                contact: "è”ç³»"
             }
         };
         
@@ -144,65 +146,141 @@
 </head>
 <body class="bg-background-light text-slate-900">
 
-<header class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
-    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-        <div class="flex items-center space-x-3">
-            <div class="flex items-center">
-                <a href="/">
-                    <img alt="UPS Protection Logo" class="h-10 object-contain" src="logo1.png"/>
-                </a>
-            </div>
-        </div>
-        <nav class="hidden md:flex space-x-8">
-            <a class="text-slate-600 hover:text-primary transition-colors" href="/" data-translate="home">Home</a>
-            <div class="relative group">
-                <a class="text-primary font-semibold cursor-pointer" data-translate="projectPortfolio">Project Portfolio</a>
-                <div class="absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-lg border border-slate-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                    <a href="/substation" class="block px-4 py-3 text-sm text-slate-700 hover:bg-slate-50 rounded-t-lg" data-translate="substationTesting">Substation Testing and Commissioning</a>
-                    <a href="/maintenance" class="block px-4 py-3 text-sm text-primary font-semibold hover:bg-slate-50" data-translate="maintenanceProject">Maintenance Project</a>
-                    <a href="/transformer" class="block px-4 py-3 text-sm text-slate-700 hover:bg-slate-50 rounded-b-lg" data-translate="transformerTesting">Power Transformer Testing and Commissioning</a>
+<header class="fixed top-0 w-full z-50 transition-all duration-300" id="main-header">
+    <div class="absolute inset-0 bg-white/90 backdrop-blur-lg border-b border-slate-200/80 shadow-sm"></div>
+    <div class="relative container mx-auto px-6">
+        <div class="flex justify-between items-center py-3">
+
+            <!-- Logo -->
+            <a href="/" class="flex items-center group">
+                <img alt="UPS Protection Logo" class="h-11 object-contain transition-transform duration-200 group-hover:scale-105" src="logo1.png"/>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center space-x-1">
+                <a href="/" class="text-slate-600 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-primary/5 hover:text-primary" data-translate="home">Home</a>
+
+                <div class="relative group/dropdown">
+                    <button class="text-primary font-semibold bg-primary/5 flex items-center space-x-1 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-primary/5 hover:text-primary">
+                        <span data-translate="projectPortfolio">Project Portfolio</span>
+                        <span class="material-icons-outlined text-base transition-transform duration-200 group-hover/dropdown:rotate-180">expand_more</span>
+                    </button>
+                    <div class="absolute top-full left-0 mt-1 w-72 bg-white rounded-xl shadow-xl border border-slate-100 opacity-0 invisible group-hover/dropdown:opacity-100 group-hover/dropdown:visible transition-all duration-200 z-50 overflow-hidden">
+                        <div class="p-1">
+                            <a href="/substation" class="flex items-center space-x-3 px-4 py-3 rounded-lg text-sm text-slate-700 hover:bg-primary/5 hover:text-primary transition-colors group/item" data-translate="substationTesting">
+                                <span class="material-icons-outlined text-primary/50 text-lg group-hover/item:text-primary transition-colors">electrical_services</span>
+                                <span>Substation Testing &amp; Commissioning</span>
+                            </a>
+                            <a href="/maintenance" class="flex items-center space-x-3 px-4 py-3 rounded-lg text-sm text-slate-700 hover:bg-primary/5 hover:text-primary transition-colors group/item" data-translate="maintenanceProject">
+                                <span class="material-icons-outlined text-primary/50 text-lg group-hover/item:text-primary transition-colors">build</span>
+                                <span>Maintenance Project</span>
+                            </a>
+                            <a href="/transformer" class="flex items-center space-x-3 px-4 py-3 rounded-lg text-sm text-slate-700 hover:bg-primary/5 hover:text-primary transition-colors group/item" data-translate="transformerTesting">
+                                <span class="material-icons-outlined text-primary/50 text-lg group-hover/item:text-primary transition-colors">transform</span>
+                                <span>Power Transformer Testing &amp; Commissioning</span>
+                            </a>
+                        </div>
+                    </div>
                 </div>
-            </div>
-            <a class="text-slate-600 hover:text-primary transition-colors" href="/equipment" data-translate="testEquipment">Test Equipment</a>
-            <a class="text-slate-600 hover:text-primary transition-colors" href="/about" data-translate="aboutUs">About Us</a>
-            <a class="text-slate-600 hover:text-primary transition-colors" href="/contact" data-translate="contactUs">Contact Us</a>
-        </nav>
-        <div class="flex items-center space-x-4">
-            <div class="relative group">
-                <button class="flex items-center space-x-1 px-3 py-2 text-slate-600 hover:text-primary hover:bg-slate-100 rounded transition-colors" id="lang-toggle" aria-label="Change language">
-                    <span class="material-icons-outlined text-sm">language</span>
-                    <span class="text-sm font-medium hidden sm:inline" id="lang-display">EN</span>
+
+                <a href="/equipment" class="text-slate-600 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-primary/5 hover:text-primary" data-translate="testEquipment">Test Equipment</a>
+                <a href="/about" class="text-slate-600 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-primary/5 hover:text-primary" data-translate="aboutUs">About Us</a>
+                <a href="/contact" class="text-slate-600 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-primary/5 hover:text-primary" data-translate="contactUs">Contact Us</a>
+            </nav>
+
+            <!-- Right: Language + Hamburger -->
+            <div class="flex items-center space-x-3">
+                <div class="relative group/lang">
+                    <button class="flex items-center space-x-2 px-4 py-2 bg-primary text-white hover:bg-primary/90 active:scale-95 rounded-full shadow-sm transition-all duration-200 font-medium text-sm" id="lang-toggle" aria-label="Change language">
+                        <span class="material-icons-outlined text-base leading-none">language</span>
+                        <span id="lang-display">EN</span>
+                        <span class="material-icons-outlined text-base leading-none transition-transform duration-200 group-hover/lang:rotate-180">expand_more</span>
+                    </button>
+                    <div class="absolute top-full right-0 mt-2 w-48 bg-white rounded-xl shadow-xl border border-slate-100 opacity-0 invisible group-hover/lang:opacity-100 group-hover/lang:visible transition-all duration-200 z-50 overflow-hidden">
+                        <div class="px-3 py-2 bg-slate-50 border-b border-slate-100">
+                            <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Select Language</p>
+                        </div>
+                        <button onclick="switchLanguage('en')" class="flex items-center space-x-3 w-full px-4 py-3 text-left text-sm text-slate-700 hover:bg-primary/5 hover:text-primary transition-colors">
+                            <span class="text-base">&#127468;&#127463;</span><span class="font-medium">English</span>
+                        </button>
+                        <button onclick="switchLanguage('ms')" class="flex items-center space-x-3 w-full px-4 py-3 text-left text-sm text-slate-700 hover:bg-primary/5 hover:text-primary transition-colors">
+                            <span class="text-base">&#127474;&#127486;</span><span class="font-medium">Bahasa Malaysia</span>
+                        </button>
+                        <button onclick="switchLanguage('zh')" class="flex items-center space-x-3 w-full px-4 py-3 text-left text-sm text-slate-700 hover:bg-primary/5 hover:text-primary transition-colors">
+                            <span class="text-base">&#127464;&#127475;</span><span class="font-medium">&#20013;&#25991;</span>
+                        </button>
+                    </div>
+                </div>
+
+                <button class="md:hidden flex flex-col justify-center items-center w-10 h-10 rounded-lg hover:bg-slate-100 transition-colors gap-1.5" id="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span class="block w-5 h-0.5 bg-slate-700 rounded-full transition-all duration-300" id="ham-top"></span>
+                    <span class="block w-5 h-0.5 bg-slate-700 rounded-full transition-all duration-300" id="ham-mid"></span>
+                    <span class="block w-5 h-0.5 bg-slate-700 rounded-full transition-all duration-300" id="ham-bot"></span>
                 </button>
-                <div class="absolute top-full right-0 mt-2 w-32 bg-white rounded-lg shadow-lg border border-slate-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                    <button onclick="switchLanguage('en')" class="block w-full px-4 py-2 text-left text-sm text-slate-700 hover:bg-slate-50 rounded-t-lg">English</button>
-                    <button onclick="switchLanguage('ms')" class="block w-full px-4 py-2 text-left text-sm text-slate-700 hover:bg-slate-50">Bahasa Malaysia</button>
-                    <button onclick="switchLanguage('zh')" class="block w-full px-4 py-2 text-left text-sm text-slate-700 hover:bg-slate-50 rounded-b-lg">中文</button>
-                </div>
             </div>
-            <button class="md:hidden p-2 hover:bg-slate-100 rounded transition-colors" id="mobile-menu-toggle" aria-label="Toggle menu">
-                <span class="material-icons-outlined">menu</span>
-            </button>
         </div>
     </div>
-    
+
     <!-- Mobile Menu -->
-    <div class="md:hidden hidden absolute top-full left-0 right-0 bg-white border-b border-slate-200 max-h-[calc(100vh-80px)] overflow-y-auto" id="mobile-menu">
-        <div class="px-6 py-4 container mx-auto">
-        <a href="/" class="block py-2 text-primary font-semibold hover:text-primary/80 transition-colors" data-translate="home">Home</a>
-        <div class="py-2">
-            <span class="text-slate-600 font-medium block py-2" data-translate="projectPortfolio">Project Portfolio</span>
-            <div class="ml-4 mt-2 space-y-2">
-                <a href="/substation" class="block py-2 text-sm text-slate-600 hover:text-primary transition-colors" data-translate="substationTesting">Substation Testing</a>
-                <a href="/maintenance" class="block py-2 text-sm text-slate-600 hover:text-primary transition-colors" data-translate="maintenanceProject">Maintenance Project</a>
-                <a href="/transformer" class="block py-2 text-sm text-slate-600 hover:text-primary transition-colors" data-translate="transformerTesting">Transformer Testing</a>
+    <div class="md:hidden hidden" id="mobile-menu">
+        <div class="bg-white border-t border-slate-100 shadow-lg">
+            <div class="container mx-auto px-6 py-4 space-y-1">
+
+                <a href="/" class="text-slate-600 flex items-center space-x-3 px-4 py-3 rounded-xl text-sm font-medium transition-all hover:bg-primary/5 hover:text-primary" data-translate="home">
+                    <span class="material-icons-outlined text-lg">home</span><span>Home</span>
+                </a>
+
+                <div>
+                    <button class="text-primary bg-primary/5 font-semibold w-full flex items-center justify-between px-4 py-3 rounded-xl text-sm font-medium transition-all hover:bg-primary/5 hover:text-primary" id="mob-portfolio-toggle">
+                        <div class="flex items-center space-x-3">
+                            <span class="material-icons-outlined text-lg">folder_open</span>
+                            <span data-translate="projectPortfolio">Project Portfolio</span>
+                        </div>
+                        <span class="material-icons-outlined text-base transition-transform duration-200" id="mob-portfolio-icon">expand_more</span>
+                    </button>
+                    <div class="hidden ml-4 mt-1 space-y-1 pl-3 border-l-2 border-primary/20" id="mob-portfolio-menu">
+                        <a href="/substation" class="flex items-center space-x-3 px-4 py-2.5 rounded-lg text-sm text-slate-600 hover:text-primary hover:bg-primary/5 transition-colors" data-translate="substationTesting">
+                            <span class="material-icons-outlined text-base text-primary/50">electrical_services</span><span>Substation Testing</span>
+                        </a>
+                        <a href="/maintenance" class="flex items-center space-x-3 px-4 py-2.5 rounded-lg text-sm text-slate-600 hover:text-primary hover:bg-primary/5 transition-colors" data-translate="maintenanceProject">
+                            <span class="material-icons-outlined text-base text-primary/50">build</span><span>Maintenance Project</span>
+                        </a>
+                        <a href="/transformer" class="flex items-center space-x-3 px-4 py-2.5 rounded-lg text-sm text-slate-600 hover:text-primary hover:bg-primary/5 transition-colors" data-translate="transformerTesting">
+                            <span class="material-icons-outlined text-base text-primary/50">transform</span><span>Transformer Testing</span>
+                        </a>
+                    </div>
+                </div>
+
+                <a href="/equipment" class="text-slate-600 flex items-center space-x-3 px-4 py-3 rounded-xl text-sm font-medium transition-all hover:bg-primary/5 hover:text-primary" data-translate="testEquipment">
+                    <span class="material-icons-outlined text-lg">precision_manufacturing</span><span>Test Equipment</span>
+                </a>
+                <a href="/about" class="text-slate-600 flex items-center space-x-3 px-4 py-3 rounded-xl text-sm font-medium transition-all hover:bg-primary/5 hover:text-primary" data-translate="aboutUs">
+                    <span class="material-icons-outlined text-lg">info</span><span>About Us</span>
+                </a>
+                <a href="/contact" class="text-slate-600 flex items-center space-x-3 px-4 py-3 rounded-xl text-sm font-medium transition-all hover:bg-primary/5 hover:text-primary" data-translate="contactUs">
+                    <span class="material-icons-outlined text-lg">mail</span><span>Contact Us</span>
+                </a>
+
+                <div class="pt-3 border-t border-slate-100">
+                    <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider px-4 mb-2">Select Language</p>
+                    <div class="flex space-x-2">
+                        <button onclick="switchLanguage('en')" class="flex-1 flex items-center justify-center space-x-1.5 px-3 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-700 hover:bg-primary hover:text-white hover:border-primary transition-all font-medium">
+                            <span>&#127468;&#127463;</span><span>EN</span>
+                        </button>
+                        <button onclick="switchLanguage('ms')" class="flex-1 flex items-center justify-center space-x-1.5 px-3 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-700 hover:bg-primary hover:text-white hover:border-primary transition-all font-medium">
+                            <span>&#127474;&#127486;</span><span>MS</span>
+                        </button>
+                        <button onclick="switchLanguage('zh')" class="flex-1 flex items-center justify-center space-x-1.5 px-3 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-700 hover:bg-primary hover:text-white hover:border-primary transition-all font-medium">
+                            <span>&#127464;&#127475;</span><span>&#20013;&#25991;</span>
+                        </button>
+                    </div>
+                </div>
+
             </div>
         </div>
-        <a href="/equipment" class="block py-2 text-slate-600 hover:text-primary transition-colors" data-translate="testEquipment">Test Equipment</a>
-        <a href="/about" class="block py-2 text-slate-600 hover:text-primary transition-colors" data-translate="aboutUs">About Us</a>
-        <a href="/contact" class="block py-2 text-slate-600 hover:text-primary transition-colors" data-translate="contactUs">Contact Us</a>
     </div>
-</div>
 </header>
+
 
 <!-- Hero Section -->
 <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
@@ -297,7 +375,7 @@
                         </tr>
                         <tr class="hover:bg-slate-50 transition-colors">
                             <td class="px-6 py-4 text-sm font-medium text-slate-900">12</td>
-                            <td class="px-6 py-4 text-sm text-slate-700">1st Silicon (M) Sdn Bhd - 33KV Switchgear – Relay Maintenance works</td>
+                            <td class="px-6 py-4 text-sm text-slate-700">1st Silicon (M) Sdn Bhd - 33KV Switchgear â€“ Relay Maintenance works</td>
                             <td class="px-6 py-4 text-sm text-slate-600">November 2002</td>
                         </tr>
                         <tr class="hover:bg-slate-50 transition-colors">
@@ -392,7 +470,7 @@
                         </tr>
                         <tr class="hover:bg-slate-50 transition-colors">
                             <td class="px-6 py-4 text-sm font-medium text-slate-900">31</td>
-                            <td class="px-6 py-4 text-sm text-slate-700">MLNG Bintulu - LPG / Module 4 – HV & LV protective relay calibration</td>
+                            <td class="px-6 py-4 text-sm text-slate-700">MLNG Bintulu - LPG / Module 4 â€“ HV & LV protective relay calibration</td>
                             <td class="px-6 py-4 text-sm text-slate-600">August 2005</td>
                         </tr>
                         <tr class="hover:bg-slate-50 transition-colors">
@@ -478,7 +556,7 @@
                         <tr class="hover:bg-slate-50 transition-colors">
                             <td class="px-6 py-4 text-sm font-medium text-slate-900">48</td>
                             <td class="px-6 py-4 text-sm text-slate-700">General Hospital, Sarawak - LV protective relay calibration - SGH, Serian, Sentosa, Betong, Sri Aman, Lundu, Bau, Mukah, Daro, Limbang, Saratok, Dalat, Kanowit, Miri, Sarikei</td>
-                            <td class="px-6 py-4 text-sm text-slate-600">October 2006 – November 2006</td>
+                            <td class="px-6 py-4 text-sm text-slate-600">October 2006 â€“ November 2006</td>
                         </tr>
                         <tr class="hover:bg-slate-50 transition-colors">
                             <td class="px-6 py-4 text-sm font-medium text-slate-900">49</td>
@@ -715,55 +793,69 @@
         <div class="pt-6 flex flex-col gap-3 text-xs md:text-sm text-center">
             <div class="flex justify-center items-center gap-4">
                 <a class="hover:text-white transition-colors" href="/terms-of-use.html">Terms of Use</a>
-                <span class="text-slate-600">·</span>
+                <span class="text-slate-600">Â·</span>
                 <a class="hover:text-white transition-colors" href="/privacy-policy.html">Privacy Policy</a>
             </div>
-            <p class="text-slate-500">© 2001 - <span id="copyright-year">2026</span> UPS Protection Sdn. Bhd. (540889-K) All rights reserved.</p>
+            <p class="text-slate-500">Â© 2001 - <span id="copyright-year">2026</span> UPS Protection Sdn. Bhd. (540889-K) All rights reserved.</p>
         </div>
     </div>
 </footer>
 
 <script>
-    // Mobile menu and language toggle (robust)
+    // Navbar: mobile menu, hamburger animation, portfolio accordion
     document.addEventListener('DOMContentLoaded', () => {
-        const mobileMenu = document.getElementById('mobile-menu');
-        const langToggle = document.getElementById('lang-toggle');
-        const langDisplay = document.getElementById('lang-display');
-        const langMenu = langToggle ? langToggle.closest('.relative').querySelector('div') : null;
+        const mobileMenu   = document.getElementById('mobile-menu');
+        const menuToggle   = document.getElementById('mobile-menu-toggle');
+        const hamTop       = document.getElementById('ham-top');
+        const hamMid       = document.getElementById('ham-mid');
+        const hamBot       = document.getElementById('ham-bot');
+        const langDisplay  = document.getElementById('lang-display');
+        const portfolioToggle = document.getElementById('mob-portfolio-toggle');
+        const portfolioMenu   = document.getElementById('mob-portfolio-menu');
+        const portfolioIcon   = document.getElementById('mob-portfolio-icon');
 
+        // Restore saved language
         const savedLang = localStorage.getItem('selectedLanguage') || 'en';
         if (langDisplay) langDisplay.textContent = savedLang.toUpperCase();
         if (typeof updateContent === 'function') updateContent(savedLang);
 
-        document.addEventListener('click', (e) => {
-            const toggle = e.target.closest('#mobile-menu-toggle');
-            if (toggle && mobileMenu) {
-                mobileMenu.classList.toggle('hidden');
-                mobileMenu.classList.add('z-50');
-            }
+        // Hamburger toggle with animation
+        function openMenu() {
+            mobileMenu.classList.remove('hidden');
+            if (hamTop) { hamTop.style.transform = 'translateY(8px) rotate(45deg)'; }
+            if (hamMid) { hamMid.style.opacity = '0'; hamMid.style.transform = 'scaleX(0)'; }
+            if (hamBot) { hamBot.style.transform = 'translateY(-8px) rotate(-45deg)'; }
+        }
+        function closeMenu() {
+            mobileMenu.classList.add('hidden');
+            if (hamTop) { hamTop.style.transform = ''; }
+            if (hamMid) { hamMid.style.opacity = ''; hamMid.style.transform = ''; }
+            if (hamBot) { hamBot.style.transform = ''; }
+        }
 
-            const link = e.target.closest('#mobile-menu a');
-            if (link && mobileMenu) {
-                mobileMenu.classList.add('hidden');
-            }
+        if (menuToggle) {
+            menuToggle.addEventListener('click', () => {
+                if (mobileMenu.classList.contains('hidden')) { openMenu(); } else { closeMenu(); }
+            });
+        }
 
-            const langBtn = e.target.closest('#lang-toggle');
-            if (langBtn && langMenu) {
-                if (langMenu.classList.contains('opacity-0')) {
-                    langMenu.classList.remove('opacity-0', 'invisible');
-                    langMenu.classList.add('opacity-100', 'visible');
-                } else {
-                    langMenu.classList.add('opacity-0', 'invisible');
-                    langMenu.classList.remove('opacity-100', 'visible');
+        // Close on nav link click
+        if (mobileMenu) {
+            mobileMenu.addEventListener('click', (e) => {
+                if (e.target.closest('a')) { closeMenu(); }
+            });
+        }
+
+        // Portfolio accordion
+        if (portfolioToggle && portfolioMenu) {
+            portfolioToggle.addEventListener('click', () => {
+                const isOpen = !portfolioMenu.classList.contains('hidden');
+                portfolioMenu.classList.toggle('hidden', isOpen);
+                if (portfolioIcon) {
+                    portfolioIcon.style.transform = isOpen ? '' : 'rotate(180deg)';
                 }
-                return;
-            }
-
-            if (!e.target.closest('.relative') && langMenu) {
-                langMenu.classList.add('opacity-0', 'invisible');
-                langMenu.classList.remove('opacity-100', 'visible');
-            }
-        });
+            });
+        }
     });
 </script>
 
